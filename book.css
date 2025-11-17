@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Bitter:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+html {
+    font-family: Arial;
+    background-image: url(istockphoto-1129874863-612x612.jpg);
+    background-size: 100vw auto;
+    background-attachment: fixed;
+}
+button:hover {
+    cursor: pointer;
+}
+.logo {
+    display: block;
+    margin: auto;
+    width: 800;
+    height: 240;
+}
+.barrinha {
+    background-color: #df7c03;
+    padding: 0.5% 2% 3%;
+    margin: 5%;
+}
+.barrinha h1{
+    color: #0171d3;
+    font-size: 45px;
+    text-align: center;
+    font-family: 'Outfit', Verdana;
+}
+.barrinha button{
+    font-size: 18px;
+    height: 40px; 
+    width: 32%;
+    background-color: #fcbf80;
+    margin: 0 0.5%;
+    border: 0;
+}
+.inputlivros {
+    margin-top: 7.5%;
+}
+.inputlivros input{
+    background-color: #fcbf80;
+    padding-left: 1%;
+    border: 0;
+    font-size: 18px;
+    height: 45px;
+    width: 75%;
+}
+.inputlivros button{
+    margin-left: 1%;
+    border: 0;
+    font-size: 18px;
+    height: 45px;
+    width: 21%;
+}
+.barradeverlivro { 
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #fcbf80;
+    padding: 0.1% 1%;
+    margin-top: 3%;
+}
+.item {
+    size: 50px 100%;
+    font-size: 20px;
+    margin: 1%;
+    padding: 0.5%;
+    background: #df7c03;
+    border: #d30101 solid 4px;
+}
+.item button{
+    float: right;
+    height: 75%;
+    width: 100px;
+}
+.contador {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: smaller;
+}

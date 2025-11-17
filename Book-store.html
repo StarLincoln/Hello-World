@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="book.css">
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmCWyW3OrSW1chxRi2icTl-BwE8CuKcB4dgA&s">
+    <title>Livraria HL</title>
+</head>
+<body>
+    <img src="livrariahl1.png" alt="Livrarialogo" class="logo">
+    <div class="barrinha"> 
+        <h1>Adicione seus livros!</h1>
+        <div class="inputlivros">
+            <input 
+                id="inputItem" 
+                placeholder="Digite um item (ex: Crepúsculo, Harry Potter, Dom Quixote...)"
+            >
+            <button id="push">Adicionar</button>
+        </div>
+    </div>
+    <div class = "barrinha">
+        <h1>Sua Lista!</h1>
+        <div class="botoes">
+            <button class="btn-operacao" id="pop"> ❌ Remover Último </button>
+            <button class="btn-operacao" id="shift"> ❌ Remover Primeiro </button>
+            <button class="btn-operacao" id="includes"> 🔍 Buscar Item </button>
+
+            <div class = "barradeverlivro">
+                <h2> Lista de Livros. Ponha mais LIVROS!</h2>
+                <div id="lista" class="lista">
+                    <p class="lista">Nenhum item ainda. Adicione um acima!</p>
+                </div>
+            </div>
+            <p class="contador"> Aqui Jaz: <span id="lenght"></span> itens</p>
+        </div>
+    </div>
+<script src="book.js"></script>
+</body>
+</html>
